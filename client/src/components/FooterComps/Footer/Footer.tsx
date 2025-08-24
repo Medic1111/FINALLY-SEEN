@@ -1,5 +1,5 @@
 import FooterIcons from "../FooterIcons/FooterIcons";
-import FooterNav from "../FooterNav/FooterNav";
+import Navigation from "../../NavComps/Navigation/Navigation";
 
 const Footer: React.FC = () => {
   return (
@@ -23,7 +23,7 @@ const Footer: React.FC = () => {
         <p className="mx-auto mt-6 max-w-md text-center leading-relaxed text-gray-500">
           Medic1111 {new Date().getFullYear()} Copyrights
         </p>
-        <FooterNav />
+        <Navigation variant="footer" />
         <FooterIcons />
       </div>
     </footer>
