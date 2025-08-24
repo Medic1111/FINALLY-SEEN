@@ -1,12 +1,13 @@
 import { useContext } from "react";
-import { AuthCtx } from "../../../features/auth-ctx";
 import { UiCtx } from "../../../features/ui-ctx";
-import NavLogged from "../NavLogged/NavLogged";
-import NavOut from "../NavOut/NavOut";
+import Navigation from "../Navigation/Navigation";
 
-const NavMobile: React.FC = () => {
+const MobileNavigation: React.FC = () => {
   const uiMgr = useContext(UiCtx);
-  const authMgr = useContext(AuthCtx);
+
+  if (!uiMgr.showMobileNav) {
+    return null;
+  }
 
   return (
     <section className="fixed inset-y-0 right-0 z-50 flex">
@@ -41,9 +42,10 @@ const NavMobile: React.FC = () => {
               </button>
             </header>
 
-            <nav className="flex flex-col divide-y divide-gray-200 border-t border-b border-gray-200 text-sm font-medium text-gray-500">
-              {!authMgr.isAuth ? <NavOut /> : <NavLogged />}
-            </nav>
+            <Navigation 
+              variant="mobile" 
+              onItemClick={() => uiMgr.setShowMobileNav(false)}
+            />
           </div>
         </div>
       </div>
@@ -51,4 +53,4 @@ const NavMobile: React.FC = () => {
   );
 };
 
-export default NavMobile;
+export default MobileNavigation;
