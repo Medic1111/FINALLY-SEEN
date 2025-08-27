@@ -1,44 +1,22 @@
+import React from "react";
+import { loggedOutLinks } from "./navLinks";
+
 const FooterNav: React.FC = () => {
   return (
-    <nav aria-label="Footer Nav" className="mt-12">
-      <ul className="flex flex-wrap justify-center gap-6 md:gap-8 lg:gap-12">
-        <li>
-          <a
-            className="text-gray-700 transition hover:text-gray-700/75"
-            href="/"
-          >
-            Github
-          </a>
-        </li>
-
-        <li>
-          <a
-            className="text-gray-700 transition hover:text-gray-700/75"
-            href="#who"
-          >
-            Who
-          </a>
-        </li>
-
-        <li>
-          <a
-            className="text-gray-700 transition hover:text-gray-700/75"
-            href="#why"
-          >
-            Why
-          </a>
-        </li>
-
-        <li>
-          <a
-            className="text-gray-700 transition hover:text-gray-700/75"
-            href="/"
-          >
-            Collab
-          </a>
-        </li>
+    <footer className="bg-gray-900 text-gray-300 p-6 mt-10">
+      <ul className="flex justify-center gap-8">
+        {loggedOutLinks.map((link) => (
+          <li key={link.path}>
+            <a href={link.path} className="hover:text-blue-400">
+              {link.name}
+            </a>
+          </li>
+        ))}
       </ul>
-    </nav>
+      <p className="text-center mt-4 text-sm">
+        © {new Date().getFullYear()} FINALLY-SEEN. All rights reserved.
+      </p>
+    </footer>
   );
 };
 
