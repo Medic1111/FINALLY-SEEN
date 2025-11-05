@@ -9,7 +9,7 @@ const ButtonBox: React.FC = () => {
   return (
     <div className="sm:flex sm:gap-4">
       <p
-        className="cursor-pointer rounded-md bg-teal-600 px-5 py-2.5 text-sm font-medium text-white shadow"
+        className="cursor-pointer rounded-md bg-teal-600 px-5 py-2.5 text-sm font-medium text-white shadow transition-all duration-200 hover:bg-teal-500"
         onClick={() => {
           uiMgr.setShowModal(true);
           authMgr.setIsLoggin(true);
@@ -20,7 +20,7 @@ const ButtonBox: React.FC = () => {
 
       <div className="hidden sm:flex">
         <p
-          className="cursor-pointer rounded-md bg-gray-100 px-5 py-2.5 text-sm font-medium text-teal-600"
+          className="cursor-pointer rounded-md bg-gray-50 px-5 py-2.5 text-sm font-medium text-teal-500"
           onClick={() => {
             uiMgr.setShowModal(true);
             authMgr.setIsLoggin(false);

@@ -1,12 +1,12 @@
 const FooterIcons: React.FC = () => {
   return (
-    <ul className="mt-12 flex justify-center gap-6 md:gap-8">
+    <ul className="mt-12 flex justify-center gap-6 md:gap-8 ">
       <li>
         <a
           href="https://www.linkedin.com/in/aryse-pagano-b6bb7b237/"
           rel="noreferrer"
           target="_blank"
-          className="text-gray-700 transition hover:text-gray-700/75"
+          className="text-gray-700 transition hover:text-gray-700/75 "
         >
           <span className="sr-only">Linkedin</span>
           <svg
