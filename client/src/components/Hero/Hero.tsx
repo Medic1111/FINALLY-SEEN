@@ -25,7 +25,7 @@ const Hero: React.FC = () => {
           <div className="mt-8 flex flex-wrap gap-4 text-center">
             <a
               href="#"
-              className="block w-full rounded bg-teal-600 px-12 py-3 text-sm font-medium text-white shadow hover:bg-teal-700 focus:outline-none focus:ring active:bg-teal-500 sm:w-auto"
+              className="block w-full rounded bg-teal-600 px-12 py-3 text-sm font-medium text-white shadow hover:bg-teal-700 focus:outline-none focus:ring active:bg-teal-500 sm:w-auto transition-all duration-300"
               onClick={() => {
                 uiMgr.setShowModal(true);
                 authMgr.setIsLoggin(false);
@@ -36,7 +36,7 @@ const Hero: React.FC = () => {
 
             <a
               href="#why"
-              className="block w-full rounded bg-teal-50 px-12 py-3 text-sm font-medium text-teal-600 shadow hover:text-teal-700 focus:outline-none focus:ring active:text-teal-500 sm:w-auto"
+              className="block w-full rounded bg-teal-50 px-12 py-3 text-sm font-medium text-teal-600 shadow hover:text-teal-700 focus:outline-none focus:ring active:text-teal-500 sm:w-auto "
             >
               Learn More
             </a>

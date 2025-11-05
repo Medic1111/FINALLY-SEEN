@@ -6,7 +6,7 @@ const Portfolio: React.FC = () => {
       {/* <Header /> */}
       <div className="relative flex">
         <div className="min-h-screen lg:w-1/3"></div>
-        <div className="hidden w-3/4 min-h-screen bg-gray-100  lg:block"></div>
+        <div className="hidden w-3/4 min-h-screen bg-gradient-to-br from-teal-50 to-white lg:block"></div>
 
         <div className="container flex flex-col justify-center w-full min-h-screen px-6 py-10 mx-auto lg:absolute lg:inset-x-0">
           <h1 className="text-3xl font-semibold text-gray-800 capitalize lg:text-4xl xl:text-5xl ">
@@ -14,7 +14,7 @@ const Portfolio: React.FC = () => {
             portfolios
           </h1>
 
-          <div className="mt-10 lg:mt-20 lg:flex lg:items-center">
+          <div className="mt-10 lg:mt-20 lg:flex lg:items-center hover:scale-105 transition-transform duration-300">
             <img
               className="object-cover object-center w-full lg:w-[32rem] rounded-lg h-96"
               src="https://raw.githubusercontent.com/Medic1111/FINALLY-SEEN/main/img1.png"
