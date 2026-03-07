@@ -1,5 +1,6 @@
 const app = require("./index");
+const PORT = process.env.PORT || 3002;
 
-app.listen(process.env.PORT || 3002, (err) =>
-  err ? console.log(err) : console.log("Server Spinning")
+app.listen(PORT, (err) =>
+  err ? console.error(err) : console.log(`Server Spinning on port ${PORT}`)
 );
