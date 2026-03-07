@@ -11,15 +11,18 @@ require("dotenv").config();
 const app = express();
 
 // GENERAL MIDDLEWARES
-app.use(morgan("dev"));
-app.use(cors({ origin: "*" }));
-app.use(express.json());
+app.use(morgan("dev")); // Log requests to the console
+app.use(cors({ origin: "*" })); // Enable CORS for all origins
+app.use(express.json()); // Parse JSON bodies
 app.use(express.static(path.resolve(__dirname, "../client/build")));
 
 // DEV TESTING ROUTES HERE:
 
 app.post("/api/v1/login", (req, res) => {
   const { username, password } = req.body;
+
+  // NOTE: This is mock data for development purposes. 
+  // In a real application, these would be stored and searched in a database.
   const mockUsers = ["medic1111", "john", "brent", "lordson"];
   const correctPass = "111111";
 
