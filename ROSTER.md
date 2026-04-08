@@ -21,7 +21,6 @@
 
 ---
 
-
 **:point_right: Priya Saraf**
 :e-mail: priyasaraf1011@gmail.com
 
@@ -49,3 +48,9 @@
 ---
 
 **:point_right: Matthew Mu** :e-mail: matty.mu96@gmail.com
+
+---
+
+- Bhavesh Ganwani
+  - MERN Developer 🚀
+  - GitHub: https://github.com/bg-bhavesh06
